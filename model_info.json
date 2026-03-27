@@ -1,0 +1,115 @@
+{
+  "model_name": "GBR (Tuned)",
+  "test_r2": 0.9025,
+  "test_rmse": 4231.7301,
+  "features": [
+    "age",
+    "sex",
+    "bmi",
+    "children",
+    "smoker",
+    "region_northwest",
+    "region_southeast",
+    "region_southwest"
+  ],
+  "all_results": {
+    "Linear Regression": {
+      "Test R\u00b2": 0.8069287081198011,
+      "Test RMSE": 5956.342894363588,
+      "Train R\u00b2": 0.7299057809339075,
+      "Train RMSE": 6081.106881541277,
+      "Overfitting": "No"
+    },
+    "Ridge Regression": {
+      "Test R\u00b2": 0.8067412087126402,
+      "Test RMSE": 5959.234416290866,
+      "Train R\u00b2": 0.7299051033041128,
+      "Train RMSE": 6081.114509873044,
+      "Overfitting": "No"
+    },
+    "Lasso Regression": {
+      "Test R\u00b2": 0.8065207221040437,
+      "Test RMSE": 5962.63285635423,
+      "Train R\u00b2": 0.7298942005598041,
+      "Train RMSE": 6081.237244823531,
+      "Overfitting": "No"
+    },
+    "Decision Tree": {
+      "Test R\u00b2": 0.8188820336469307,
+      "Test RMSE": 5769.014181311075,
+      "Train R\u00b2": 1.0,
+      "Train RMSE": 0.0,
+      "Overfitting": "Yes"
+    },
+    "Random Forest": {
+      "Test R\u00b2": 0.8797583526299999,
+      "Test RMSE": 4700.545910267128,
+      "Train R\u00b2": 0.9736538137257016,
+      "Train RMSE": 1899.2575924985138,
+      "Overfitting": "Yes"
+    },
+    "SVR": {
+      "Test R\u00b2": 0.8705008304774271,
+      "Test RMSE": 4878.1408024019875,
+      "Train R\u00b2": 0.8257389971387288,
+      "Train RMSE": 4884.556041393688,
+      "Overfitting": "No"
+    },
+    "KNN": {
+      "Test R\u00b2": 0.8371231762189264,
+      "Test RMSE": 5470.795560201992,
+      "Train R\u00b2": 0.8504758211455027,
+      "Train RMSE": 4524.605355477301,
+      "Overfitting": "No"
+    },
+    "Gradient Boosting": {
+      "Test R\u00b2": 0.8954596770400494,
+      "Test RMSE": 4382.912077683729,
+      "Train R\u00b2": 0.9149030751041483,
+      "Train RMSE": 3413.3586685747323,
+      "Overfitting": "No"
+    },
+    "AdaBoost": {
+      "Test R\u00b2": 0.8711128861952638,
+      "Test RMSE": 4866.599299138524,
+      "Train R\u00b2": 0.8285231044529939,
+      "Train RMSE": 4845.3795090791955,
+      "Overfitting": "No"
+    },
+    "Extra Trees": {
+      "Test R\u00b2": 0.8542765585834166,
+      "Test RMSE": 5174.704439215355,
+      "Train R\u00b2": 1.0,
+      "Train RMSE": 2.4520098728451086e-11,
+      "Overfitting": "Yes"
+    },
+    "Bagging": {
+      "Test R\u00b2": 0.8778968801787388,
+      "Test RMSE": 4736.790971268808,
+      "Train R\u00b2": 0.9722860183092712,
+      "Train RMSE": 1947.9349734771317,
+      "Overfitting": "Yes"
+    },
+    "Stacking Ensemble": {
+      "Test R\u00b2": 0.8991154637731532,
+      "Test RMSE": 4305.594651108841,
+      "Train R\u00b2": 0.9129311337091658,
+      "Train RMSE": 3452.6808578152845,
+      "Overfitting": "No"
+    },
+    "GBR (Tuned)": {
+      "Test R\u00b2": 0.9025472177964152,
+      "Test RMSE": 4231.730105711519,
+      "Train R\u00b2": 0.8760544356575608,
+      "Train RMSE": 4119.4618647064935,
+      "Overfitting": "No"
+    },
+    "RF (Tuned)": {
+      "Test R\u00b2": 0.880566255944062,
+      "Test RMSE": 4684.727817217476,
+      "Train R\u00b2": 0.9556137762483057,
+      "Train RMSE": 2465.182586104268,
+      "Overfitting": "Yes"
+    }
+  }
+}
